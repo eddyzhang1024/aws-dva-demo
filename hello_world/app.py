@@ -11,6 +11,7 @@ dynamodb = boto3.resource("dynamodb")
 table = dynamodb.Table("OrdersTable")
 
 def lambda_handler(event, context):
+    print("DEPLOY VERSION TEST")
     http_method = event.get("httpMethod")
     path = event.get("path")
 

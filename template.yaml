@@ -21,6 +21,9 @@ Resources:
       Handler: app.lambda_handler
       Runtime: python3.10
       Timeout: 10
+      AutoPublishAlias: Prod
+      DeploymentPreference:
+        Type: Canary10Percent5Minutes
       Architectures:
       - x86_64
       Events:
